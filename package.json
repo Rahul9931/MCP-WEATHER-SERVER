@@ -1,0 +1,12 @@
+{
+  "name": "weather-mcp-server",
+  "version": "1.0.0",
+  "description": "A weather MCP server for Node.js",
+  "main": "weather-server.js",
+  "scripts": {
+    "start": "node weather-server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}

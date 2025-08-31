@@ -1,0 +1,19 @@
+{
+	"servers": {
+		"weather-server": {
+			"command": "node",
+			"args": [
+				"${workspaceFolder}/weather-server.js"
+			],
+			"type": "stdio"
+		},
+		"my-mcp-server-2e13814c": {
+			"type": "stdio",
+			"command": "node",
+			"args": [
+				"${workspaceFolder}/weather-server.js"
+			]
+		}
+	},
+	"inputs": []
+}
